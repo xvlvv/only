@@ -12,7 +12,7 @@ return new class extends Migration {
     {
         Schema::create('car_models', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('manufacturer_id')->references('id')->on('car_manufacturers')->onDelete('cascade');
+            $table->foreignId('car_manufacturer_id')->references('id')->on('car_manufacturers')->onDelete('cascade');
             $table->string('model_name');
             $table->integer('tier');
             $table->timestamps();

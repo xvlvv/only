@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('cars', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('model_id')->references('id')->on('car_models');
+            $table->foreignId('car_model_id')->references('id')->on('car_models');
             $table->foreignId('driver_id')->references('id')->on('users');
             $table->timestamps();
         });
